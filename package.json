@@ -1,0 +1,16 @@
+{
+  "name": "ml-sync-worker",
+  "version": "1.0.0",
+  "description": "Worker agendador que dispara sincronizações no Lovable via HTTP",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "node-cron": "^3.0.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
